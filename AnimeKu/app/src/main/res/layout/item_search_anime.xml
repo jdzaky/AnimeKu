@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:backgroundTint="#2d2d2d"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="top">
+
+        <!-- Anime Cover Portrait -->
+        <ImageView
+            android:id="@+id/iv_anime_cover"
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:src="@drawable/placeholder_anime"
+            android:scaleType="centerCrop"
+            android:background="@drawable/rounded_background"
+            android:contentDescription="Anime Cover" />
+
+        <!-- Anime Info -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:orientation="vertical">
+
+            <!-- Anime Title -->
+            <TextView
+                android:id="@+id/tv_anime_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Attack on Titan: Final Season"
+                android:textColor="#ffffff"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Episode Count -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="6dp">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/ic_episode"
+                    android:contentDescription="Episodes Icon"
+                    app:tint="#87CEEB" />
+
+                <TextView
+                    android:id="@+id/tv_episode_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:text="24 Episodes"
+                    android:textColor="#cccccc"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <!-- Anime Status -->
+            <TextView
+                android:id="@+id/tv_anime_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Completed"
+                android:textColor="#87CEEB"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:background="@drawable/filter_chip_background"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"
+                android:layout_marginBottom="6dp" />
+
+            <!-- Rating -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:src="@drawable/ic_star"
+                    android:contentDescription="Rating Star"
+                    app:tint="#FFD700" />
+
+                <TextView
+                    android:id="@+id/tv_anime_rating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:text="9.2"
+                    android:textColor="#FFD700"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <!-- Plot/Synopsis -->
+            <TextView
+                android:id="@+id/tv_anime_plot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Humanity fights for survival against the gigantic Titans beyond the walls. The final battle approaches as secrets are revealed and the truth about the world comes to light..."
+                android:textColor="#aaaaaa"
+                android:textSize="12sp"
+                android:maxLines="3"
+                android:ellipsize="end"
+                android:lineSpacingExtra="2dp" />
+
+        </LinearLayout>
+
+        <!-- Add to Watchlist Button -->
+        <ImageView
+            android:id="@+id/iv_add_watchlist"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="8dp"
+            android:src="@drawable/ic_wishlist"
+            android:background="@drawable/circle_background"
+            android:backgroundTint="#87CEEB"
+            android:padding="8dp"
+            android:contentDescription="Add to Watchlist"
+            android:clickable="true"
+            android:focusable="true"
+            app:tint="#ffffff" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
